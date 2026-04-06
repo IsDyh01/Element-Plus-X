@@ -5,7 +5,7 @@ import { avatar1, avatar2 } from '@assets/mock';
 import BubbleList from '@components/BubbleList/index.vue';
 import { DocumentCopy, Refresh, Search, Star } from '@element-plus/icons-vue';
 import { ElMessage } from 'element-plus';
-import { XMarkdown } from '../../components';
+import { XMarkdown } from '../../index';
 
 const props = defineProps<Pick<BubbleListProps, 'list'>>();
 
@@ -102,7 +102,7 @@ onMounted(() => {
             :src="item.avatar"
             class="avatar"
             :style="{ width: item.avatarSize, height: item.avatarSize }"
-          >
+          />
         </template>
 
         <template #header="{ item }">

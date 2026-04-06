@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import type { MentionOption } from '@components/MentionSender/types';
 import { ElMessage } from 'element-plus';
-import { MentionSender } from '../../components';
+import { MentionSender } from '../../index';
 
 function handleSubmit(value: string) {
   ElMessage.success(`点击了Submit ${value}`);

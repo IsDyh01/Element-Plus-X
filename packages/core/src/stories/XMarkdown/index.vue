@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ConfigProvider } from '../../components';
+import { ConfigProvider } from '../../index';
 
 const props = defineProps<{
   markdown: string;

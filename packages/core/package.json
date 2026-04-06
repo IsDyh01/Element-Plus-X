@@ -29,39 +29,34 @@
   ],
   "exports": {
     ".": {
-      "types": "./types/index.d.ts",
+      "types": "./dist/index.d.ts",
       "import": "./dist/es/index.js",
       "require": "./dist/umd/index.js"
     },
     "./es/*": "./dist/es/*",
     "./styles/*": "./dist/styles/*",
-    "./types/*": "./types/components/*/types.d.ts"
+    "./types/*": "./dist/components/*/types.d.ts"
   },
   "main": "dist/es/index.js",
   "module": "dist/es/index.js",
   "browser": "dist/umd/index.js",
   "unpkg": "dist/umd/index.js",
   "jsdelivr": "dist/umd/index.js",
-  "types": "types/index.d.ts",
+  "types": "dist/index.d.ts",
   "typesVersions": {
     "*": {
       "": [
-        "./types/index.d.ts"
+        "./dist/index.d.ts"
       ],
       "./types/*": [
-        "types/components/*/types.d.ts"
+        "dist/components/*/types.d.ts"
       ]
     }
   },
   "files": [
     "!dist/**/*.map",
     "README.md",
-    "dist",
-    "types/components",
-    "types/components.d.ts",
-    "types/dom-speech-recognition-env.d.ts",
-    "types/hooks",
-    "types/index.d.ts"
+    "dist"
   ],
   "scripts": {
     "build:es": "set NODE_OPTIONS=\"--max-old-space-size=4096\" && pnpm run generate-types && vue-tsc -b --noEmit && vite build",

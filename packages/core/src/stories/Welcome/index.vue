@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { Welcome } from '../../components';
+import { Welcome } from '../../index';
 </script>
 
 <template>

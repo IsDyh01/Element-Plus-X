@@ -1,14 +1,12 @@
 <script lang="ts" setup>
-import { FilesCard } from '../../components';
+import { FilesCard } from '../../index';
 </script>
 
 <template>
   <div class="component-container">
-    <div class="component-title">
-      文件卡片
-    </div>
+    <div class="component-title">文件卡片</div>
     <FilesCard v-bind="$attrs" />
-    <br>
+    <br />
     <FilesCard
       v-bind="$attrs"
       name="FilesCardDemo.png"

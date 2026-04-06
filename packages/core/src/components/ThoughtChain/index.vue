@@ -10,7 +10,7 @@ import type {
 import { Check, Close, Loading } from '@element-plus/icons-vue';
 import { get } from 'radash';
 import { computed, ref, watch } from 'vue';
-import { Typewriter } from '../../components';
+import Typewriter from '../Typewriter/index.vue';
 
 const props = withDefaults(defineProps<ThoughtChainProps<T>>(), {
   // @ts-expect-errorFIXME: 暂时不做类型校验, vue类型检测问题
@@ -102,8 +102,7 @@ function setRadialGradient(
         width:2px;
         background: linear-gradient(to bottom, ${colors[index]} 0% , ${colors[index < length ? index + 1 : index]} 100%);`
         );
-      }
-      else {
+      } else {
         line.setAttribute('style', ``);
       }
     }
@@ -114,8 +113,7 @@ function getEle() {
   if (getLineColor.value && timelineRef.value && props.lineGradient) {
     const ele = timelineRef.value.$el.children[0].children;
     setRadialGradient(getLineColor.value, ele);
-  }
-  else if (getLineColor.value && timelineRef.value && !props.lineGradient) {
+  } else if (getLineColor.value && timelineRef.value && !props.lineGradient) {
     const ele = timelineRef.value.$el.children[0].children;
     setRadialGradient([], ele);
   }
